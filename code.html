@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>  
+    <link rel="stylesheet" href="style.css"> 
+
+</head> 
+
+<body>
+     <div class="container">
+          <h1>contact Us</h1>  
+
+          <form >  
+            <label for="inp1">first Name *</label> 
+              <input id="inp1" type="text" required>  
+
+            <label id="lab2" for="inp2">last Name *</label>
+              <input type="text"id="inp2"required> 
+
+            <label id="labEm" for="inpEmail">Email Address *</label>
+              <input type="email" id="inpEmail"required> 
+            
+              <p>Query Type *</p> 
+            <div class="divchoi"> 
+              <input type="radio"  id="inpchoi" required value="General Enquiry" name="lang">  
+              <label id="labchoi" for="inpchoi">General Enquiry</label>
+              </div>
+            <div class="divchoi2">
+              <input type="radio"  id="inpchoi2"  required value="Support Request" name="lang">   
+              <label id='labchoi2' for="inpchoi2">Support Request</label> 
+            </div>
+
+            <label for="inpMess">Message *</label>  
+            <textarea id="inpMess" cols="30" rows="10" maxlength="300"></textarea>
+           
+            
+            <input id="inpCheck" type="checkbox"  required>
+            <label id="labelch" for="inpCheck">I consent to being contacted by the team *</label>  
+         </form>    
+
+         <button id="btn">Submit</button>
+
+
+
+      </div>   
+     
+
+
+
+
+</body> 
+
+
+  <script src="codeJs.js"></script>
+</html>
