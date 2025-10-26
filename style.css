@@ -1,0 +1,287 @@
+
+
+body{
+     background-color: #123;
+} 
+
+*{
+    font-family: system-ui ; 
+    font-weight: 500; 
+    margin-left: 10px; 
+}
+
+.container{
+    border: 1px solid white ;
+    width: 90%; 
+    padding: 5px ; 
+    margin: auto ; 
+    background: white;  
+    font-size: medium;
+} 
+
+h1{
+    margin-top: 2px; 
+    margin-left: 15px; 
+    text-transform: capitalize; 
+} 
+
+form label{  
+   margin-top: 15px; 
+   margin-bottom: 10px; 
+   display: block; 
+   font-weight: 500;  
+   text-transform: capitalize ; 
+   font-size: smaller;
+} 
+
+form input{ 
+    padding: 15px;
+    border-radius: 8px ;  
+    border: 1px solid grey;  
+    outline: none;
+    padding-top: 15px ;
+    padding-bottom: 10px ; 
+    font-size: smaller ; 
+    font-weight: 600; 
+} 
+
+form #inp1{
+    width: 40%; 
+    color: #123; 
+}
+form #inp2{ 
+   position: absolute ; 
+   left: 310px ;
+   top: 108px;
+   width: 35%;   
+} 
+
+form #lab2{
+   position: absolute ; 
+   left: 310px; 
+   top: 66px;
+} 
+
+textarea{
+    padding-left: 10px; 
+    padding-top: 5px;
+    outline: none; 
+    width: 93%; 
+    height: 100px;
+}
+
+form #inpEmail{
+   width: 90%; 
+   font-size: smaller ; 
+   font-weight: 600; 
+} 
+
+.divchoi , .divchoi2{
+    border: 1px solid grey  ; 
+    width: 40%  ; 
+    padding: 15px ; 
+    border-radius: 7px ;
+}
+
+.divchoi #labchoi , .divchoi2 #labchoi2{
+   display: inline  ;
+   font-size: medium  ;
+   color: rgba(56, 52, 52, 0.769)     ;  
+   position: relative     ; 
+   bottom: 3px    ; 
+   right: 5px     ;
+} 
+
+#inpchoi , #inpchoi2{
+    width: 18px ;
+    height: 18px ; 
+    cursor: pointer;
+}   
+
+
+.divchoi2{
+    position: absolute ; 
+    left: 310px; 
+    top:293px; 
+    width: 35%;
+}
+
+#labelch{
+   display: inline ;   
+   margin-top: 5px;
+   margin-bottom: 10px; 
+   color: rgba(56, 52, 52, 0.769) ;
+}  
+
+#inpCheck{
+    margin-top: 25px ;
+    margin-bottom: 25px ; 
+    width: 15px ;
+    height: 15px; 
+    cursor: pointer;
+}
+
+#btn{
+   display: flex ;
+   justify-self: center ; 
+   padding: 10px; 
+   width: 94%; 
+   margin-top: 5px ;
+   margin-bottom: 10px;  
+   justify-content: center ;  
+   outline: none; 
+   border: none; 
+   border-radius: 4px;
+   background-color: rgb(4, 151, 117);  
+   color: #fff; 
+   font-weight: 700; 
+   cursor: pointer ; 
+   transition: 0.5s;
+}
+
+#btn:hover{
+    background-color: black;  
+    letter-spacing: 1px; 
+    font-weight: 800;
+    transition: 0.6s;
+}
+
+@media (max-width:600px){ 
+
+    .container{
+        border: 1px solid white ;
+        width: 95%; 
+        padding: 10px ; 
+        margin: auto ; 
+        background: white;  
+        font-size: medium;
+    }       
+    form #inp2{
+       position: absolute ; 
+       left: 260px ;
+       top: 113px;
+       width: 33%;   
+    }    
+    form #lab2{
+        position: absolute ; 
+        left: 260px; 
+        top: 70px;
+    } 
+    form #inpEmail{
+        width: 91%; 
+        font-size: smaller ; 
+        font-weight: 600; 
+    }   
+    .divchoi2{
+        position: absolute ; 
+        left: 260px; 
+        top:298px; 
+        width: 30%;  
+        padding: 15px; 
+        width: 33% ;
+    }          
+    .divchoi2 #labchoi2{
+        position: relative;
+        bottom: 3px   ; 
+        right: 5px   ; 
+        font-size: smaller;  
+    } 
+    textarea{
+        padding-left: 10px; 
+        padding-top: 5px;
+        outline: none; 
+        width: 95%; 
+        height: 100px;
+    }  
+    #labelch{ 
+        position: relative; 
+        bottom: 3px;  
+        right: 7px;
+        font-size: 13px; 
+
+    }  
+    #btn{
+        width: 96%; 
+        position: relative ; 
+        left: 5px; 
+    } 
+    
+
+}
+
+
+@media (min-width:992px){
+        
+    .container{
+        width: 70%; 
+        padding: 5px ; 
+    }   
+        
+    form #inp1{
+        width: 40%; 
+        color: #123; 
+    }
+    form #inp2{ 
+        position: absolute ; 
+        left: 610px ;
+        top: 108px;
+        width: 30%;   
+    }  
+        
+    form #lab2{
+        position: absolute ; 
+        left: 610px; 
+        top: 66px;
+    }      
+    form #inpEmail{
+        width: 91%; 
+        font-size: smaller ; 
+        font-weight: 600; 
+    }     
+    .divchoi2{
+        position: absolute ; 
+        left: 610px; 
+        top:293px; 
+        width: 30%; 
+        padding: 15px;
+    }        
+    textarea{
+        padding-left: 10px; 
+        padding-top: 5px;
+        outline: none; 
+        width: 93%; 
+        height: 100px;
+    }
+
+    #labelch{
+        display: inline ;   
+        margin-top: 5px;
+        margin-bottom: 10px;  
+        font-size: larger; 
+        position: relative; 
+        bottom: 2px;
+        color: rgba(56, 52, 52, 0.769) ;
+    }  
+    
+    #inpCheck{
+        margin-top: 20px ;
+        margin-bottom: 25px ; 
+        width: 20px ;
+        height: 20px; 
+        cursor: pointer;
+    }
+
+        
+    #btn{
+        display: flex ;
+        justify-self: center ; 
+        padding: 10px;  
+        width: 94%; 
+        margin-top: 5px ;
+        margin-bottom: 10px;  
+        position: relative ; 
+        right: 10px;
+        justify-content: center ;  
+     
+    }
+}
